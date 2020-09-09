@@ -10,4 +10,5 @@ PNG file, 192x192
 PNG file, 512x512
 
 That's it, you're almost done.
+
 [Next](https://github.com/undefyned/pepper/wiki/Building-the-app)
