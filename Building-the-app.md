@@ -1,0 +1,1 @@
+Open a powershell/cmd window in the project root directory, type `**npm run build**`
