@@ -19,4 +19,4 @@ Nothing much here, Just the first two lines for the names and the last two for t
 ### public/index.html
 Just change the theme-color, description and title, that's it.
 
-[Now, to the icons](https://github.com/undefyned/pepper/wiki/Icons)
+[Now, to the icons](https://github.com/undefyned/pepper/wiki/App-Icons)
