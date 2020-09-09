@@ -1,1 +1,1 @@
-Need help? Ran into an issue? [Drop me a DM](twitter.com/imundefyned)
+Need help? Ran into an issue? [Drop me a DM](https://twitter.com/imundefyned)
